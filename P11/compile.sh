@@ -1,0 +1,1 @@
+g++ @opcjeCpp prz.cpp -lm -o prz.e
