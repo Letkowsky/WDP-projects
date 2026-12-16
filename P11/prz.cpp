@@ -1,5 +1,12 @@
 #include <stdio.h>
 #include <vector>
+#include <cmath>
+
+
+double invSqrt(int x) {
+    return 1.0 / std::sqrt(x);
+}
+
 
 int main(){
     int n,U;
@@ -12,6 +19,10 @@ int main(){
         int a,b;
         scanf("%d%d",&a,&b);
         T.push_back({a,b});
+    }
+
+    for(int begin = 0 ; begin < n ; ++begin){
+        
     }
 
     
