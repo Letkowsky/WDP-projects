@@ -1,8 +1,13 @@
-Dany jest ciąg punktów (x1,y1),…,(xn,yn) takich, że współrzędne x tworzą ciąg rosnący (x1<⋯<xn). Przedział indeksów [l,r] nazwiemy U-ścisłym jeśli |yi−yj|≤U dla każdych i,j∈[l,r]. Przedział U-ścisły I jest maksymalny, jeśli nie istnieje przedział U-ścisły J taki że I⊊J. Wreszcie jakość przedziału U-ścisłego [l,r] definiujemy jako (xr−xl)/r−l+1−−−−−−−√.
+Dany jest ciąg punktów (x1,y1),…,(xn,yn) takich, że współrzędne x tworzą ciąg rosnący (x1<⋯<xn). 
+Przedział indeksów [l,r] nazwiemy U-ścisłym jeśli |yi−yj|≤U dla każdych i,j∈[l,r]. 
+Przedział U-ścisły I jest maksymalny, jeśli nie istnieje przedział U-ścisły J taki że I⊊J. 
+Wreszcie jakość przedziału U-ścisłego [l,r] definiujemy jako (xr−xl)/r−l+1−−−−−−−√.
 
-Dla każdego indeksu i=1,…,n chcemy wyznaczyć maksymalny przedział U-ścisły [li,ri] zawierający i o największej jakości. Jeśli istnieje wiele takich przedziałów, to chcemy wybrać mniejszy z nich (taki, którego lewy koniec jest mniejszy).
+Dla każdego indeksu i=1,…,n chcemy wyznaczyć maksymalny przedział U-ścisły [li,ri] zawierający i o największej jakości. 
+Jeśli istnieje wiele takich przedziałów, to chcemy wybrać mniejszy z nich (taki, którego lewy koniec jest mniejszy).
 
-Napisz program w C++, który wczyta z stdin liczby n (1≤n≤3⋅106) oraz U (0≤U≤109) i n par liczb całkowitych (x1,y1),…,(xn,yn), każda z zakresu od 0 do 109, i wypisze na stdout wyznaczone przedziały, dla i=1,…,n, po jednym w wierszu.
+Napisz program w C++, który wczyta z stdin liczby n (1≤n≤3⋅106) oraz U (0≤U≤109) i n par liczb całkowitych (x1,y1),…,(xn,yn), 
+każda z zakresu od 0 do 109, i wypisze na stdout wyznaczone przedziały, dla i=1,…,n, po jednym w wierszu.
 
 Komenda kompilacji:
 
