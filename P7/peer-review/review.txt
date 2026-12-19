@@ -1,0 +1,12 @@
+Poprawność: OK; nie znalazłem błędów
+
+Jakieś moje drobne przemyślenia:
+linia 27: faktycznie nie jest to ładne ale nie wiem jak to zrobić inaczej
+linia 52: nie wiem czy jest potrzebne ale może być
+linia 63: bardzo fajnie jest jak tolerancja jest jakimś globalnym constem, wtedy możesz to łatwo edytować.
+linia 74: nwm jak to jest z robieniem sqrt() chyba można, ja chciałem uniknąć, w ogóle da się uprościć całą funkcje
+linia 85: jak ci sie chce możesz dodać consty w nagłówku i wtedy ładnie widać że nie zmieniasz niczego w rekurencji
+
+
+
+wgl mamy mega podobny kod; gerat minds think alike 

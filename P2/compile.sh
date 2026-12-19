@@ -1,0 +1,1 @@
+gcc @opcje ocen.c gra.c -o ocen

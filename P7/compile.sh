@@ -1,0 +1,1 @@
+gcc @opcje origami.c -o origami.e
